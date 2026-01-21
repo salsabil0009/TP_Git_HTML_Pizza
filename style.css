@@ -1,0 +1,45 @@
+.header {display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(227, 211, 75);
+    
+
+}
+
+.options {justify-content: space-around;
+
+}
+
+.logo {height: 125px;
+    border-radius: 50%;
+    margin-left: 12px;
+}
+
+.barres {height: 45px;
+    margin-top: 20px;
+    border-radius: 50%;
+}
+
+.compte {height: 45px;
+    border-radius: 50%;
+}
+
+.langue {height: 45px;
+    border-radius: 50%;
+}
+
+.video {height: 675px;
+    filter: brightness(0.4); 
+    display: block;
+}
+
+.affichage {width: 670px;
+    position: relative;
+}
+
+h2 {position: absolute;
+}
+
+
+
