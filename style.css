@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff8e1 }
+  header {
+  background-color: orange; 
+  color: black;
+}
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: yellow
+}
+.logo {
+  height: 50px;
+}
+
+.drapeau {
+  height: 25px;
+  border-radius: 3px;
+}
+
+.menu-nav {
+  background-color: black; 
+}
+
+
+.leslistes {
+  list-style-type: none;
+  display: flex;
+  padding: 10px;
+  margin: 0;
+}
+
+.li {
+  margin-right: 15px;
+}
+
+menu-nav a:hover {
+  color: orange; 
+}
+
+
+
