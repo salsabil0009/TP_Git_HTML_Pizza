@@ -58,4 +58,49 @@
 
 
 
+.actualité {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: orange;
+}
+
+.actualité h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.pizza-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.burger-card:hover {
+  transform: scale(1.30);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.titre2 {font-family: Special Gothic Expanded One;
+    color:antiquewhite;
+}
+
+.actualité h3 {font-family: Libre Franklin;
+    font-size: 15px;
+
+}
 
