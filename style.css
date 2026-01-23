@@ -2,13 +2,23 @@
     justify-content: space-between;
     align-items: center;
     padding: 10px;
-    background-color: orange;
-    
+    background-color: orange; 
 }
 
-.options {justify-content: space-around;
+.liste {list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 70px;
+    margin: 0;
+    font-family: Libre Franklin;
+    font-weight: bold;
+    font-size: 16px;
+}
 
-
+.options {
+   margin: 0;
+   
 }
 
 .logo {height: 125px;
@@ -45,8 +55,7 @@
     font-family: Special Gothic Expanded One;
 }
 
-h2 {
-}
+
 
 
 
