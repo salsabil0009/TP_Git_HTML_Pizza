@@ -67,6 +67,8 @@ h1 {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px; 
   padding-top: 2cm;
+  margin: 1cm;
+
 }
 
   .menu2{
@@ -74,6 +76,8 @@ h1 {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px; 
   padding-top: 2cm;
+  margin: 1cm;
+
 }
 .menu3{
   
@@ -81,6 +85,7 @@ h1 {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px; 
 padding-top: 2cm;
+margin: 1cm;
 
 }
 .btn {
@@ -98,6 +103,162 @@ padding-top: 2cm;
 .btn:hover {
   background-color: darkred;
 }
+.footer {
+  background-color: #222;
+  color: white;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+  padding-top: 2cm;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.footer-column {
+  width: 45%;
+}
+
+.footer-column h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #ff0000;
+}
+footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+.footer-apps {
+  text-align: center;
+}
+
+.store-btn {
+  width: 150px;
+  margin: 10px;
+}
+.photo {
+  border-radius: 15px;
+}
+.top-header1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: orange
+}
+.logo1 {
+  height: 100px;
+  border-radius: 50%;
+}
+
+.drapeau1 {
+  height: 60px;
+  border-radius: 50%;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff8e1 }
+  header {
+  background-color: orange; 
+  color: black;
+}
+.contact {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 500px;
+}
+
+.h2 {
+  color: orange;
+  margin-bottom: 20px;
+}
+
+.para {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.contact a {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+.footer1 {
+  background-color:orange;
+  color: white;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+  padding-top: 2cm;
+}
+
+.footer-columns1 {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.footer-column1 {
+  width: 45%;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #ff0000;
+}
+footer-column ul1 {
+  list-style: none;
+  padding: 0;
+}
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column1 ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-column1 ul li a:hover {
+  text-decoration: underline;
+}
+.footer-apps1{
+  text-align: center;
+}
+
+.store-btn1 {
+  width: 150px;
+  margin: 10px;
+}
+
+
+
 
 
 
