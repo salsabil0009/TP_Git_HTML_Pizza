@@ -1,3 +1,175 @@
+
+.header {display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: orange; 
+}
+
+
+
+.liste {list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 70px;
+    margin: 0;
+    font-family: Libre Franklin;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.options {
+   margin: 0;
+   
+}
+
+.logo {height: 125px;
+    border-radius: 50%;
+    margin-left: 12px;
+}
+
+.barres {height: 45px;
+    margin-top: 20px;
+    border-radius: 50%;
+}
+
+.compte {height: 45px;
+    border-radius: 50%;
+}
+
+.langue {height: 45px;
+    border-radius: 50%;
+}
+
+.video {height: 675px;
+    filter: brightness(0.4); 
+    display: block;
+}
+
+.titre {width: 670px;
+    position: absolute;
+    color: rgb(224, 166, 60);
+    top:70%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 20px;
+    font-family: Special Gothic Expanded One;
+}
+
+
+
+
+.actualité {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: orange;
+}
+
+.actualité h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.pizza-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.burger-card:hover {
+  transform: scale(1.30);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.titre2 {font-family: Special Gothic Expanded One;
+    color:antiquewhite;
+}
+
+.actualité h3 {font-family: Libre Franklin;
+    font-size: 15px;
+
+}
+
+.liste bouton {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.column {
+  width: 45%;
+}
+
+.column h3 {
+  margin-bottom: 10px;
+  color: orangered;
+  font-family: Libre Franklin;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+  font-family: Libre Franklin;
+}
+
+.column ul li {
+  margin-bottom: 8px;
+}
+
+.column ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.column ul li a:hover {
+  text-decoration: underline;
+}
+
+.app-icons {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.app-icons img {
+  height: 40px;
+  margin: 0 10px;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -254,45 +426,4 @@ footer-column ul1 {
 
 .store-btn1 {
   width: 150px;
-  margin: 10px;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  margin: 
