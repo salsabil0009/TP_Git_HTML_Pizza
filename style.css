@@ -2,12 +2,12 @@
     justify-content: space-between;
     align-items: center;
     padding: 10px;
-    background-color: rgb(227, 211, 75);
+    background-color: orange;
     
-
 }
 
 .options {justify-content: space-around;
+
 
 }
 
@@ -34,11 +34,18 @@
     display: block;
 }
 
-.affichage {width: 670px;
-    position: relative;
+.titre {width: 670px;
+    position: absolute;
+    color: rgb(224, 166, 60);
+    top:70%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 20px;
+    font-family: Special Gothic Expanded One;
 }
 
-h2 {position: absolute;
+h2 {
 }
 
 
